@@ -17,12 +17,15 @@ individual trainers.
 
 from trainer import NeuralNetwork
 from multiprocessing import Process, Queue
+from multiprocessing.shared_memory import SharedMemory
 from dataclasses import dataclass
 from enum import Enum, auto
 import time
 from numpy.typing import NDArray
 from typing import Any
 import numpy as np
+from typing import TypedDict
+from collections.abc import Callable
 
 class MessageType(Enum):
     TRAIN = auto()
@@ -45,7 +48,7 @@ class Message:
     iteration: int
     payload: Any = None
 
-mailboxes: dict[int | str, Queue] = {"meta" : Queue()}
+mailboxes: dict[int | str, Queue[Message]] = {"meta" : Queue()}
 """List of all mailboxes associated with processes,
 the 'meta' mailbox is the one that is used to communicate with all
 trainers but is not part of any training process.
@@ -54,8 +57,27 @@ trainers but is not part of any training process.
 trainers: list[Process] = []
 """List of all running trainer processes"""
 
-meta = {
-    "layers"  : [784, 128, 64, 10],
+@dataclass
+class SharedArray:
+    name : str
+    shape : tuple[int, ...]
+    dtype : np.dtype
+    offset : int = 0
+
+class Meta(TypedDict):
+    layers: list[int] 
+    mu: float
+    iterations: int
+    shuffle: bool
+    sample_size: int
+    trigger_after: int
+    c_t: float | int
+    consensus: float
+    download_speed: Callable[[], float | int]
+    upload_speed: Callable[[], float | int]
+
+meta: Meta  = {
+    "layers" : [784, 128, 64, 10],
     "mu"  : 0.1,
     "iterations"  : 100,
     "shuffle"  : True,
@@ -63,12 +85,12 @@ meta = {
 
     # this is relevant to SPARQ-SGD
     "trigger_after"  : 10,
-    "c_t"  : 0.2,
+    "c_t" : 0.2,
     "consensus"  : 0.5,
 
     # this is relevant to the simulation
-    "download_speed"  : lambda: 0.5 / 8 * 10**6, # in Mbps to bytes/second
-    "upload_speed"  : lambda: 0.1 / 8 * 10**6 # in Mbps to bytes/second
+    "download_speed"  : lambda: 1000 / 8 * 10**6, # in Mbps to bytes/second
+    "upload_speed"  : lambda: 400 / 8 * 10**6 # in Mbps to bytes/second
 }
 
 def squared_norm(x: NDArray[np.float64]) -> float:
@@ -94,12 +116,14 @@ def compress(x: NDArray[np.float64]) -> NDArray[np.float16]:
     return x.astype(np.float16)
 
 def setup_trainers(
-    n: int
+    n: int,
+    layers: list[int]
     ) -> list[Process]:
     """Starts the trainers who will end up training in a distributed fashion.
 
     Args:
         n: the number of trainers to make
+        layers: the dimension of the layers in the networks
 
     Returns:
         the list of process ids this function created
@@ -108,22 +132,23 @@ def setup_trainers(
     global trainers
 
     if len(trainers) > 0: raise ValueError("Previous trainers still exist (call `destroy_trainers`?)")
-    
+
     for i in range(n): mailboxes[i] = Queue() 
 
-    rand = np.random.default_rng()
     for i in range(n):
-        perm = rand.permutation(n)
-        # lazy, just give each worker 3 neighbors
-        # TODO: could this laziness be solved?
-        neighbors = [perm[i] for i in range(3)]
+        # lazy neighbor definition
+        neighbors = list({
+            (i - 1) % n,
+            (i + 1) % n
+        } - {i})
 
         process = Process(
             target=trainer,
              args=(
                  i,
                  neighbors,
-                 mailboxes
+                 mailboxes,
+                 layers
              )
         )
         process.start()
@@ -135,8 +160,13 @@ def setup_trainers(
 
 def run_trainers(
         iterations: int,
-        data: NDArray[np.float64],
-        expected: NDArray[np.float64]
+        data: SharedArray,
+        expected: SharedArray,
+        mu: float = 0.1,
+        sample_size: int = 64,
+        c_t: float = 0.2,
+        trigger_after: int  = 10,
+        consensus: float = 0.5
     ):
     """Initiates the training regime.
 
@@ -144,6 +174,11 @@ def run_trainers(
         iterations: the maximum number of iterations to run
         data: the dataset to train on
         expected: the expected dataset to use while training
+        mu: the learning rate
+        sample_size: the number of samples to take per iteration
+        c_t: the triggering condition
+        trigger_after: the number of iterations to perform before consensus
+        consensus: the consensus factor
     """
     global trainers
     global mailboxes
@@ -155,7 +190,12 @@ def run_trainers(
         payload = (
             iterations,
             data,
-            expected
+            expected,
+            mu,
+            sample_size,
+            c_t,
+            trigger_after,
+            consensus
         )
     )
     for i in range(len(trainers)):
@@ -216,64 +256,65 @@ def join_trainers() -> NeuralNetwork:
         send(i, msg, mailboxes)
 
     msg = mb.get()
-    print(f"{msg.type} from trainer {msg.sender}")
+    # print(f"{msg.type} from trainer {msg.sender}")
     nn_join = msg.payload
     n = len(trainers)
-    l_w = len(nn_join.weights)
 
     # initiate the averaging
-    for i in range(1, l_w):
+    for i in nn_join.weights:
         nn_join.weights[i] /= n
         nn_join.biases[i] /= n
 
-    for i in range(n - 1):
+    for _ in range(n - 1):
         msg = mb.get()
-        print(f"OK from trainer {msg.sender}")
+        # print(f"{msg.type} from trainer {msg.sender}")
         nn = msg.payload
-        w = nn.weights
-        b = nn.biases
 
-        for j in range(1, l_w):
+        for j in nn.weights:
             nn_join.weights[j] += nn.weights[j] / n
             nn_join.biases[j]  += nn.biases[j] / n
 
     return nn_join
 
-def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
+def trainer(
+        i: int,
+        neighbors: list[int],
+        mailboxes: dict[int | str, Queue[Message]],
+        layers: list[int]
+    ):
     """Defines a thread that will perform training
 
     Args:
         i: this trainer's identifier
         neighbors: the list of neighbors to this trainer
         mailboxes: the list of mailboxes to work with
+        layers: the dimension of the layers in the network
     """
-    global meta
-    
-    nn = NeuralNetwork(meta["layers"])
+   
+    nn = NeuralNetwork(layers)
     mb = mailboxes[i]
     t = 0
     
-    estimates = dict()
-    me_estimate = { # build my estimates
+    me_estimate: dict[str, dict[int, NDArray]] = { # build my estimates
         "w" : {
-            i + 1 : np.zeros_like(w)
-            for i, w in enumerate(nn.weights)
+            i : np.zeros_like(w)
+            for i, w in nn.weights.items()
         },
         "b" : {
-            i + 1 : np.zeros_like(b)
-            for i, b in enumerate(nn.biases)
+            i : np.zeros_like(b)
+            for i, b in nn.biases.items()
         }
     }
     # add estimates of my neighbors
-    estimates = {
+    estimates: dict[int, dict[str, dict[int, NDArray]]] = {
         i : {
             "w" : {
-                j + 1 : np.zeros_like(w)
-                for j, w in enumerate(nn.weights)
+                j : np.zeros_like(w)
+                for j, w in nn.weights.items()
             },
             "b" : {
-                j + 1 : np.zeros_like(b)
-                for j, b in enumerate(nn.biases)
+                j : np.zeros_like(b)
+                for j, b in nn.biases.items()
             }
         }
         for i in neighbors
@@ -299,14 +340,13 @@ def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
 
         while (
             received.type != MessageType.CONSENSUS
-            and receive.iteration != iteration
+            or received.iteration != iteration
         ):
             messages.append(received)
             received = mb.get()
 
-        for m in range(len(messages) - 1, -1, -1):
-            m = messages[m]
-            send(m.sender, m, mailboxes)
+        for m in messages:
+            send(i, m, mailboxes)
 
         return received
 
@@ -316,50 +356,82 @@ def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
         
         match msg.type:
             case MessageType.TRAIN:
-                max_iter, train_data, expected = msg.payload
+                (
+                    max_iter,
+                    x_desc,
+                    y_desc,
+                    mu,
+                    sample_size,
+                    c_t,
+                    trigger_after,
+                    consensus
+                ) = msg.payload
+
+                assert type(x_desc) is SharedArray
+                assert type(y_desc) is SharedArray
+                assert x_desc.name == y_desc.name
+
+                shm = SharedMemory(
+                    name = x_desc.name,
+                    create = False
+                )
+                train_data = np.ndarray(
+                    shape = x_desc.shape,
+                    dtype = x_desc.dtype,
+                    buffer = shm.buf,
+                    offset = x_desc.offset
+                )
+                expected = np.ndarray(
+                    shape = y_desc.shape,
+                    dtype = y_desc.dtype,
+                    buffer = shm.buf,
+                    offset = y_desc.offset
+                )
+
+                train_data.flags.writeable = False
+                expected.flags.writeable = False
+
                 # payload should have the number of iterations to perform
-                while t + meta["trigger_after"] <= max_iter:
+                while t + trigger_after <= max_iter:
                     # train for a number of iterations
                     nn.learn(train_data,
                              expected,
-                             meta["mu"],
-                             meta["trigger_after"],
+                             mu,
+                             trigger_after,
                              shuffle=True,
-                             sample_size=meta["sample_size"]
+                             sample_size=sample_size
                     )
-                    t += meta["trigger_after"]
+                    t += trigger_after
 
                     # now it's time to SPARQ
 
                     # first find the norm
-                    diff_w = [
-                        nn.weights[i] - me_estimate["w"][i]
-                        for i in nn.weights.keys())
-                    ]
-                    diff_b = [
-                        nn.biases[i] - me_estimate["b"][i]
-                        for i in nn.biases.keys())
-                    ]
+                    diff_w = {
+                        ind: nn.weights[ind] - me_estimate["w"][ind]
+                        for ind in nn.weights
+                    }
+                    diff_b = {
+                        ind: nn.biases[ind] - me_estimate["b"][ind]
+                        for ind in nn.biases
+                    }
                     norm = (
-                        sum(squared_norm(w) for w in diff_w)
-                        + sum(squared_norm(b) for b in diff_b)
+                        sum(squared_norm(w) for w in diff_w.values())
+                        + sum(squared_norm(b) for b in diff_b.values())
                     )
-                    if norm > meta["c_t"] * meta["mu"]**2:
-                        c_diff_w = [compress(x) for x in diff_w]
-                        c_diff_b = [compress(x) for x in diff_b]
-                        q_w_i = c_diff_w
-                        q_b_i = c_diff_b
+                    if norm > c_t * mu**2:
+                        q_w_i = {ind : compress(x) for ind, x in diff_w.items()}
+                        q_b_i = {ind : compress(x) for ind, x in diff_b.items()}
+                        
+                        # update my own parameters
+                        e_w = me_estimate["w"] 
+                        e_b = me_estimate["b"] 
+                        for l in e_w: # keys are the same
+                            e_w[l] += q_w_i[l]
+                            e_b[l] += q_b_i[l]
                     else:
                         # heartbeat message that I've got nothing new
                         q_w_i = None
                         q_b_i = None
-
-                    # update my own parameters
-                    e_w = me_estimate["w"] 
-                    e_b = me_estimate["b"] 
-                    for l in e_w.keys(): # keys are the same
-                        e_w[l] += q_w_i[l]
-                        e_b[l] += q_b_i[l]
 
                     # transmit to neighbors
                     for n in neighbors:
@@ -376,9 +448,11 @@ def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
 
                         # simulate uploading the message
                         if msg.payload is not None:
+                            assert q_w_i is not None
+                            assert q_b_i is not None
                             upload_bytes = (
-                                sum(x.nbytes for x in q_w_i)
-                                + sum(x.nbytes for x in q_b_i)
+                                sum(x.nbytes for x in q_w_i.values())
+                                + sum(x.nbytes for x in q_b_i.values())
                             )
                             time.sleep(
                                 upload_bytes
@@ -398,8 +472,8 @@ def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
 
                             # simulate downloading the message
                             download_bytes = (
-                                sum(x.nbytes for x in q_w_j)
-                                + sum(x.nbytes for x in q_b_j)
+                                sum(x.nbytes for x in q_w_j.values())
+                                + sum(x.nbytes for x in q_b_j.values())
                             )
                             time.sleep(
                                 download_bytes
@@ -407,33 +481,38 @@ def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
                             )
                             
                             # update my estimate of what node j has
+                            assert type(msg.sender) is int
                             e_w = estimates[msg.sender]["w"] 
                             e_b = estimates[msg.sender]["b"] 
-                            for l in e_w.keys(): # keys are the same
+                            for l in e_w: # keys are the same
                                 e_w[l] += q_w_j[l]
                                 e_b[l] += q_b_j[l]
                     
                     # consensus step
                     est = estimates.values()
                     consensus_w = {
-                        w_i : meta["consensus"] * np.sum([
+                        w_i : consensus * np.sum([
                             e["w"][w_i] - me_estimate["w"][w_i]
                             for e in est
                         ], axis=0)
-                        for w_i in range(len(nn.weights))
+                        for w_i in nn.weights
                     }
                     consensus_b = {
-                        b_i : meta["consensus"] * np.sum([
+                        b_i : consensus * np.sum([
                             e["b"][b_i] - me_estimate["b"][b_i]
                             for e in est
                         ], axis=0)
-                        for b_i in range(len(nn.biases))
+                        for b_i in nn.biases
                     }
 
-                    for l in range(len(nn.weights)): # |weights| = |biases|
+                    for l in nn.weights: # |weights| = |biases|
                         nn.weights[l] += consensus_w[l]
                         nn.biases[l] += consensus_b[l]
 
+                del train_data, expected
+                shm.close()
+
+                
                 done_msg = Message(
                     type = MessageType.DONE,
                     sender = i,
@@ -458,7 +537,11 @@ def trainer(i: int, neighbors: list[int], mailboxes: list[Queue]):
                 break
                 
 
-def send(to: int | str, message: Message, mailboxes: list[Queue]):
+def send(
+        to: int | str,
+        message: Message,
+        mailboxes: dict[int | str, Queue[Message]]
+    ):
     """Sends a message from the process to a process at the id
 
     Args:

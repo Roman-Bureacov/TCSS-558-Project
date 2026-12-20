@@ -4,6 +4,10 @@ Simple utility file to set up data organization.
 """
 
 import numpy as np
+from collections.abc import Callable
+import time
+from numpy.typing import NDArray
+from trainer import NeuralNetwork
 
 def make_data() -> tuple[NDArray, NDArray, NDArray, NDArray]:
     """Makes the data
@@ -31,6 +35,25 @@ def make_data() -> tuple[NDArray, NDArray, NDArray, NDArray]:
         x_test,
         y_test,
     )
+
+def time_this(f: Callable[[], None]) -> float:
+    """times a function's thread running time in nanoseconds
+
+    Args:
+        f: the function to time
+
+    Returns:
+        the total thread running time in nanoseconds
+    """
+    start = time.thread_time_ns()
+
+    f()
+
+    end = time.thread_time_ns()
+
+    return end - start    
+
+    
 
 def accuracy(nn: NeuralNetwork, x_test: NDArray, y_test: NDArray) -> float:
     """Evaluates the accuracy of the neural network.
