@@ -137,10 +137,13 @@ def setup_trainers(
 
     for i in range(n):
         # lazy neighbor definition
-        neighbors = list({
-            (i - 1) % n,
-            (i + 1) % n
-        } - {i})
+        if i > 3:
+            neighbors = list({
+                (i - 1) % n,
+                (i + 1) % n
+            } - {i})
+        else:
+            neighbors = []
 
         process = Process(
             target=trainer,

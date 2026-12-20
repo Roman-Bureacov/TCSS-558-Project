@@ -118,6 +118,25 @@ def experiment[T1: (int, float), T2: (int, float)](
 			print(f"-- {var2_name} at {j}")
 			f_experiment(i, j)
 
+def experiment0():
+	"""Reference experiment"""
+	iterations = [60000/2**i for i in range(9 + 1)]
+	sample_sizes = [2**i for i in range(10 + 1)]
+
+	experiment(
+		var1_name = "iterations",
+		var2_name = "sample_sizes",
+		var1 = iterations,
+		var2 = sample_sizes,
+		f_experiment = lambda iteration, sample_size: run(
+			n = 1,
+			iterations = iteration,
+			sample_size = sample_size,
+			c_t = 2**32,
+			consensus = 0
+		)
+	)
+
 def experiment1():
 	"""Runs the first experiment: c_t vs iterations vs time/accuracy"""
 	iterations = [2**i for i in range(9 + 1)] # 2^0... 2^9
