@@ -128,7 +128,7 @@ def experiment0():
 		var2_name = "iterations",
 		var1 = sample_sizes,
 		var2 = iterations,
-		f_experiment = lambda iteration, sample_size: run(
+		f_experiment = lambda sample_size, iteration: run(
 			n = 1,
 			iterations = iteration,
 			sample_size = sample_size,
