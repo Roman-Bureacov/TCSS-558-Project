@@ -120,7 +120,7 @@ def experiment[T1: (int, float), T2: (int, float)](
 
 def experiment0():
 	"""Reference experiment"""
-	iterations = [60000/2**i for i in range(9 + 1)]
+	iterations = [60000//2**i for i in range(int(np.log(60000)), -1, -1)]
 	sample_sizes = [2**i for i in range(10 + 1)]
 
 	experiment(
@@ -169,7 +169,7 @@ def experiment2():
 
 def experiment3():
 	"""Runs the third experiment: c_t vs consensus vs time/accuracy"""
-	consensi = [2**i/2**10 for i in range(10 + 1)]
+	consensi = [2**i//2**10 for i in range(10 + 1)]
 
 	experiment(
 		var1_name = "c_t",
