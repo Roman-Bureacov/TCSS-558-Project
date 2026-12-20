@@ -124,10 +124,10 @@ def experiment0():
 	sample_sizes = [2**i for i in range(10 + 1)]
 
 	experiment(
-		var1_name = "iterations",
-		var2_name = "sample_sizes",
-		var1 = iterations,
-		var2 = sample_sizes,
+		var1_name = "sample_sizes",
+		var2_name = "iterations",
+		var1 = sample_sizes,
+		var2 = iterations,
 		f_experiment = lambda iteration, sample_size: run(
 			n = 1,
 			iterations = iteration,
