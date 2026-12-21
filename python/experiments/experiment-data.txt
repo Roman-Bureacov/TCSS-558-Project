@@ -1,0 +1,2390 @@
+
+- c_t at 0
+-- iterations at 1
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 1 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 215.865266 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.05%
+-- iterations at 2
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 2 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 232.187328 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.76%
+-- iterations at 4
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 4 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 210.384037 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 7.43%
+-- iterations at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 8 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 211.55421 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.17%
+-- iterations at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 16 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 219.79714 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 6.63%
+-- iterations at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 32 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 21674.315707 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 23.66%
+-- iterations at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 64 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 43185.830545 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 31.76%
+-- iterations at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 89916.909402 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 18.21%
+-- iterations at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 256 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 181218.473897 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 54.42%
+-- iterations at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 512 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 364799.077616 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 77.07%
+- c_t at 1024
+-- iterations at 1
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 1 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 214.662372 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 11.38%
+-- iterations at 2
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 2 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 221.434645 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 13.96%
+-- iterations at 4
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 4 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 234.956036 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 11.40%
+-- iterations at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 8 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 217.625447 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 15.16%
+-- iterations at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 16 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 217.987793 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 7.16%
+-- iterations at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 32 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 21638.435324 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 30.68%
+-- iterations at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 64 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 43542.835463 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 29.34%
+-- iterations at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 89897.873437 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 35.06%
+-- iterations at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 256 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 180855.341046 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 76.71%
+-- iterations at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 512 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 364881.23214 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 65.75%
+- c_t at 2048
+-- iterations at 1
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 1 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 218.008536 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 7.20%
+-- iterations at 2
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 2 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 217.026163 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 13.44%
+-- iterations at 4
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 4 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 234.318714 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 12.22%
+-- iterations at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 8 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 212.560467 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 11.94%
+-- iterations at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 16 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 208.793234 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.10%
+-- iterations at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 32 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 21506.659485 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 11.99%
+-- iterations at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 64 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 43230.220817 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 33.75%
+-- iterations at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+Neural Network completed
+Training complete, took 89596.727342 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 54.75%
+-- iterations at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 256 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 182108.043479 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 67.87%
+-- iterations at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 512 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 368123.438649 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 62.98%
+- c_t at 4096
+-- iterations at 1
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 1 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 223.860996 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 13.23%
+-- iterations at 2
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 2 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 210.987597 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 5.47%
+-- iterations at 4
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 4 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 214.469146 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 8.55%
+-- iterations at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 8 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+Neural Network completed
+Training complete, took 214.86383 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.54%
+-- iterations at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 16 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 221.881932 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.36%
+-- iterations at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 32 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 21568.50315 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 23.73%
+-- iterations at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 64 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 43736.243319 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 33.31%
+-- iterations at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 90283.628732 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 42.82%
+-- iterations at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 256 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 182061.560303 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 65.08%
+-- iterations at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 512 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 365210.097359 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 65.97%
+- c_t at 8192
+-- iterations at 1
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 1 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 213.968916 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 6.71%
+-- iterations at 2
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 2 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 222.273511 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 12.72%
+-- iterations at 4
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 4 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 214.885026 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 6.04%
+-- iterations at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 8 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 204.984062 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 13.13%
+-- iterations at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 16 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 217.924115 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 13.51%
+-- iterations at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 32 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 21543.874808 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 27.75%
+-- iterations at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 64 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 43455.86857 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 26.14%
+-- iterations at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+Neural Network completed
+Training complete, took 89886.476105 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 55.54%
+-- iterations at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 256 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 181098.480806 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 52.65%
+-- iterations at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 512 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+Neural Network completed
+Training complete, took 364656.446022 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 76.55%
+- c_t at 16384
+-- iterations at 1
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 1 iterations
+Asking workers to join...
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 210.908462 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 10.13%
+-- iterations at 2
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 2 iterations
+Asking workers to join...
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 215.650343 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 11.01%
+-- iterations at 4
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 4 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 221.182342 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 9.03%
+-- iterations at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 8 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 218.210253 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 7.40%
+-- iterations at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 16 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 211.252509 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 8.16%
+-- iterations at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 32 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 21697.472801 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 22.34%
+-- iterations at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 64 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 43391.341096 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 31.21%
+-- iterations at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 89722.556931 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 40.98%
+-- iterations at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 256 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 180852.022787 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 55.95%
+-- iterations at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 512 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+Neural Network completed
+Training complete, took 365235.959419 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 75.60%
+beginning experiment
+- c_t at 0
+-- sizes at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 6488.537837 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 61.66%
+-- sizes at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 12154.56406 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 61.75%
+-- sizes at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 23281.603457 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 49.01%
+-- sizes at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 45496.168907 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 58.30%
+-- sizes at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 89907.865455 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 33.15%
+-- sizes at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 178040.150422 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 33.71%
+-- sizes at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+Neural Network completed
+Training complete, took 355509.469312 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 44.24%
+-- sizes at 1024
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 712439.235832 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 44.98%
+- c_t at 1024
+-- sizes at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 6554.150671 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 62.31%
+-- sizes at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 12118.36147 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 58.88%
+-- sizes at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 23199.53726 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 57.99%
+-- sizes at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 45327.162676 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 43.65%
+-- sizes at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 89891.26832 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 38.99%
+-- sizes at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 178897.241586 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 45.91%
+-- sizes at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 357157.808529 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 23.85%
+-- sizes at 1024
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 711490.20912 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 59.80%
+- c_t at 2048
+-- sizes at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 6563.487339 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 61.93%
+-- sizes at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 12077.82445 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 59.04%
+-- sizes at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 23192.708411 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 59.68%
+-- sizes at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 45366.159048 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 44.60%
+-- sizes at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 89728.482356 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 56.18%
+-- sizes at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 178652.934601 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 40.67%
+-- sizes at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 355973.849302 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 60.93%
+-- sizes at 1024
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 712138.062332 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 30.93%
+- c_t at 4096
+-- sizes at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+Neural Network completed
+Training complete, took 6559.536105 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 59.26%
+-- sizes at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 12162.084006 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 71.75%
+-- sizes at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+Neural Network completed
+Training complete, took 23169.885259 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 57.86%
+-- sizes at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 45448.393213 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 53.30%
+-- sizes at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 89867.326735 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 59.61%
+-- sizes at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 178349.050378 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 29.98%
+-- sizes at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+Neural Network completed
+Training complete, took 356730.328259 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 46.81%
+-- sizes at 1024
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+Neural Network completed
+Training complete, took 713258.733209 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 30.28%
+- c_t at 8192
+-- sizes at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 6562.728292 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 65.76%
+-- sizes at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 12086.414222 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 62.74%
+-- sizes at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 23331.674631 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 28.55%
+-- sizes at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 45373.039388 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 41.22%
+-- sizes at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+Neural Network completed
+Training complete, took 90149.251651 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 38.29%
+-- sizes at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+Neural Network completed
+Training complete, took 179126.733903 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 46.84%
+-- sizes at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+Neural Network completed
+Training complete, took 356578.015923 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 48.33%
+-- sizes at 1024
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 713207.861604 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 56.04%
+- c_t at 16384
+-- sizes at 8
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 6555.668359 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 49.28%
+-- sizes at 16
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+Neural Network completed
+Training complete, took 12119.637685 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 58.63%
+-- sizes at 32
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+Neural Network completed
+Training complete, took 23203.867752 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 52.19%
+-- sizes at 64
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 3
+Neural Network completed
+Training complete, took 45374.258707 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 42.13%
+-- sizes at 128
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 2
+Neural Network completed
+Training complete, took 90140.414813 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 52.40%
+-- sizes at 256
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 178615.510754 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 47.62%
+-- sizes at 512
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 5
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 1
+Neural Network completed
+Training complete, took 357377.607332 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 49.94%
+-- sizes at 1024
+Importing data...
+Creating shared memory...
+Setting up workers...
+Workers set up
+Telling workers to train for 128 iterations
+Asking workers to join...
+MessageType.DONE from trainer 1
+MessageType.DONE from trainer 8
+MessageType.DONE from trainer 9
+MessageType.DONE from trainer 0
+MessageType.DONE from trainer 7
+MessageType.DONE from trainer 2
+MessageType.DONE from trainer 3
+MessageType.DONE from trainer 4
+MessageType.DONE from trainer 6
+MessageType.DONE from trainer 5
+Neural Network completed
+Training complete, took 710405.497574 ms
+Shutting workers down...
+Testing accuracy...
+Resulting neural network accuracy: 23.23%
